@@ -19,6 +19,6 @@ Python • Power BI • R • SQL • English • Alteryx • Excel
 
 ## 📫 Contact
 
-📧 Email • 💼 LinkedIn • 📱 WhatsApp
+💼 LinkedIn 
 
 **Turning data into insights that support better decisions.**
