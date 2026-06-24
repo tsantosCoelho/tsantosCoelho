@@ -15,7 +15,7 @@ Turning data into audit insights through ETL and data analytics.
 
 ## 🌱 Currently learning and improving
 
-Python • Power BI • R • SQL • English • Alteryx • Excel
+Python • Power BI • R • SQL • English • Alteryx • Excel • Cybersecurity
 
 ## 📫 Contact
 
