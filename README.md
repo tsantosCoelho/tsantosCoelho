@@ -1,16 +1,24 @@
-## Hi there 👋
+👋 Hi, 
 
-<!--
-**tsantosCoelho/tsantosCoelho** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Thiago, 
 
-Here are some ideas to get you started:
+Audit Tech & Data Analytics @ KPMG Brazil
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Turning data into audit insights through ETL and data analytics.
+
+## 🚀 What I Do
+* ETL and data preparation
+* Journal Entry analysis
+* Audit data analytics
+* Process automation
+* Custom analytics solutions
+
+## 🌱 Currently learning and improving
+
+Python • Power BI • R • SQL • English • Alteryx • Excel
+
+## 📫 Contact
+
+📧 Email • 💼 LinkedIn • 📱 WhatsApp
+
+**Turning data into insights that support better decisions.**
